@@ -1,0 +1,12 @@
+print("Mondj egy egesz vagy racionalis szamot")
+a=float(input())
+print("Mondj meg egyet")
+b= float(input())
+print("Mondj meg egyet")
+c= float(input())
+print("Mondj meg egyet")
+d= float(input())
+print("Mondj meg egyet")
+e= float(input())
+s=a+b+c+d+e
+print("Az osszeg",s)
